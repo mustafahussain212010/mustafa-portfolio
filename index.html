@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name – Web Developer & Designer</title>
+<meta name="description" content="Portfolio of Your Name, a web developer and designer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo">Your Name</a>
+    <ul id="menu">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><button class="icon-btn" id="theme" aria-label="Switch between light and dark theme">☾</button></li>
+    </ul>
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <h1>I build fast, clear websites.</h1>
+      <p>Hi, I'm Your Name, a web developer and designer. I turn ideas into products that are easy to use and pleasant to look at.</p>
+      <div class="actions">
+        <a class="btn" href="#work">See my work</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button aria-pressed="true" data-filter="all">All</button>
+        <button aria-pressed="false" data-filter="web">Web apps</button>
+        <button aria-pressed="false" data-filter="design">Design</button>
+        <button aria-pressed="false" data-filter="mobile">Mobile</button>
+      </div>
+      <div class="grid">
+        <article class="project" data-cat="web">
+          <div class="thumb">Shoply</div>
+          <div class="body">
+            <h3>Shoply online store</h3>
+            <p>An e-commerce site with cart, search, and secure checkout.</p>
+            <div class="tags"><span>React</span><span>Node.js</span></div>
+            <a class="link" href="#">View project</a>
+          </div>
+        </article>
+        <article class="project" data-cat="design">
+          <div class="thumb">Brightly</div>
+          <div class="body">
+            <h3>Brightly brand identity</h3>
+            <p>Logo, color system, and a component library for a startup.</p>
+            <div class="tags"><span>Figma</span><span>Branding</span></div>
+            <a class="link" href="#">View project</a>
+          </div>
+        </article>
+        <article class="project" data-cat="mobile">
+          <div class="thumb">Fitly</div>
+          <div class="body">
+            <h3>Fitly workout tracker</h3>
+            <p>A mobile app that logs workouts and charts progress over time.</p>
+            <div class="tags"><span>React Native</span><span>Firebase</span></div>
+            <a class="link" href="#">View project</a>
+          </div>
+        </article>
+        <article class="project" data-cat="web">
+          <div class="thumb">Taskboard</div>
+          <div class="body">
+            <h3>Taskboard dashboard</h3>
+            <p>A team dashboard with drag-and-drop boards and live updates.</p>
+            <div class="tags"><span>JavaScript</span><span>REST API</span></div>
+            <a class="link" href="#">View project</a>
+          </div>
+        </article>
+        <article class="project" data-cat="design">
+          <div class="thumb">Ledger</div>
+          <div class="body">
+            <h3>Ledger app redesign</h3>
+            <p>A simpler layout for a finance app, tested with real users.</p>
+            <div class="tags"><span>UX research</span><span>Prototyping</span></div>
+            <a class="link" href="#">View project</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <h2>About me</h2>
+        <p>I'm a developer with a design background. I care about performance, accessibility, and details that make a page feel finished.</p>
+        <p>I've worked with startups and small teams, from first sketch to launch. Outside of work I read, hike, and take photos.</p>
+      </div>
+      <ul class="skills" aria-label="Skills">
+        <li>HTML &amp; CSS <div class="bar"><i data-w="95%"></i></div></li>
+        <li>JavaScript <div class="bar"><i data-w="88%"></i></div></li>
+        <li>React <div class="bar"><i data-w="80%"></i></div></li>
+        <li>UI design <div class="bar"><i data-w="85%"></i></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Let's work together</h2>
+      <form id="contactForm" novalidate>
+        <label>Name <input type="text" name="name" required autocomplete="name"></label>
+        <label>Email <input type="email" name="email" required autocomplete="email"></label>
+        <label>Message <textarea name="message" required></textarea></label>
+        <button class="btn" type="submit">Send message</button>
+        <p class="status" id="status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> Your Name</span>
+    <span>
+      <a href="https://github.com/">GitHub</a>
+      <a href="https://linkedin.com/">LinkedIn</a>
+      <a href="mailto:you@example.com">Email</a>
+    </span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
